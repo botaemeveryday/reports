@@ -53,4 +53,4 @@ curl -O https://raw.githubusercontent.com/botaemeveryday/reports/main/templates/
 
 ## Лицензия
 
-MIT
+[MIT](../../LICENSE.md)

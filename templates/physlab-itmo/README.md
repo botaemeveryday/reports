@@ -55,3 +55,7 @@ curl -O https://raw.githubusercontent.com/botaemeveryday/reports/main/templates/
 ```bash
 typst compile my-report.typ
 ```
+
+## Лицензия
+
+[MIT](../../LICENSE.md)
